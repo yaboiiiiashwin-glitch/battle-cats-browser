@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Battle Cats Browser</title>
   <style>
     body {
@@ -14,27 +14,34 @@
       text-align: center;
     }
 
-    h1 {
-      margin-top: 40px;
-    }
+    h1 { margin: 20px; }
 
     #game {
-      width: 90%;
-      max-width: 900px;
-      height: 550px;
-      margin: 25px auto;
+      width: 95%;
+      max-width: 1000px;
+      height: 600px;
+      margin: auto;
       background: #292929;
       border: 3px solid white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      position: relative;
+    }
+
+    #status {
+      padding: 20px;
+      color: #ccc;
     }
   </style>
 </head>
 <body>
   <h1>Battle Cats</h1>
+
   <div id="game">
-    <p>Game loading area</p>
+    <p id="status">Waiting for game files...</p>
   </div>
+
+  <script>
+    // Browser game loader will go here.
+    console.log("Game page initialized.");
+  </script>
 </body>
 </html>
